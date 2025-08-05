@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>Password Generator</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    </head>
+    <body class="bg">
+        <div class="container">
+     
+        <h2 id="main-text" >Generate a <span> random password</span></h2>
+        <h4 id="below-text">Never use an insecure password again</h4>
+        <div class="password-generator">
+        <button class="generate-buttons"onclick=passwordGenerator() id="generate-password"> Generate passwords</button>
+        <input type="number" placeholder="Enter password length"class="input" id="password-length">
+            </div>
+
+            <div id="line"></div>
+
+        <div class="input-fields">
+            <input type="text" class="input" id="password1">
+            <input type="text" class="input" id="password2">
+        </div>
+        <div class="copy-buttons">
+            <button class="buttons" onclick=copier1()>Copy to clipboard</button>
+            <button class="buttons" onclick=copier2()>Copy to clipboard</button>
+        </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
